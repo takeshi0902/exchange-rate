@@ -78,7 +78,7 @@
     "spot_sell": 1.926
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "CHB": {
   "bank_code": "CHB",
@@ -151,7 +151,7 @@
     "spot_sell": 1.918
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "ESUN": {
   "bank_code": "ESUN",
@@ -234,7 +234,7 @@
     "spot_sell": 1.89
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "FIRST": {
   "bank_code": "FIRST",
@@ -315,7 +315,7 @@
     "spot_sell": 1.918
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "FUBON": {
   "bank_code": "FUBON",
@@ -392,7 +392,7 @@
     "spot_sell": 1.9264
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "HNCB": {
   "bank_code": "HNCB",
@@ -532,7 +532,7 @@
     "spot_sell": 1.92
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "MEGA": {
   "bank_code": "MEGA",
@@ -643,7 +643,7 @@
     "spot_sell": 1.92
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "SINOPAC": {
   "bank_code": "SINOPAC",
@@ -724,7 +724,7 @@
     "spot_sell": 1.9047
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "TAISHIN": {
   "bank_code": "TAISHIN",
@@ -747,10 +747,10 @@
     "spot_sell": 38.273
    },
    "CNY": {
-    "cash_buy": 4.8423,
-    "cash_sell": 4.9723,
-    "spot_buy": 4.9113,
-    "spot_sell": 4.9573
+    "cash_buy": 4.8421,
+    "cash_sell": 4.9721,
+    "spot_buy": 4.9111,
+    "spot_sell": 4.9571
    },
    "EUR": {
     "cash_buy": 34.812,
@@ -805,7 +805,7 @@
     "spot_sell": 1.9085
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  },
  "TCB": {
   "bank_code": "TCB",
@@ -880,6 +880,6 @@
     "spot_sell": 1.9221
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-20T21:13:28+08:00"
  }
 }
