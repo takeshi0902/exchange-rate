@@ -78,7 +78,7 @@
     "spot_sell": 1.926
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "CHB": {
   "bank_code": "CHB",
@@ -151,7 +151,7 @@
     "spot_sell": 1.918
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "ESUN": {
   "bank_code": "ESUN",
@@ -160,81 +160,81 @@
    "AUD": {
     "cash_buy": 21.01,
     "cash_sell": 21.81,
-    "spot_buy": 21.35,
-    "spot_sell": 21.47
+    "spot_buy": 21.3,
+    "spot_sell": 21.52
    },
    "CAD": {
     "cash_buy": 22.56,
     "cash_sell": 23.36,
-    "spot_buy": 22.915,
-    "spot_sell": 23.005
+    "spot_buy": 22.87,
+    "spot_sell": 23.05
    },
    "CHF": {
-    "spot_buy": 38.04,
-    "spot_sell": 38.2
+    "spot_buy": 37.99,
+    "spot_sell": 38.25
    },
    "CNY": {
     "cash_buy": 4.868,
     "cash_sell": 5.028,
-    "spot_buy": 4.929,
-    "spot_sell": 4.949
+    "spot_buy": 4.914,
+    "spot_sell": 4.964
    },
    "EUR": {
     "cash_buy": 34.86,
     "cash_sell": 35.86,
-    "spot_buy": 35.28,
-    "spot_sell": 35.44
+    "spot_buy": 35.16,
+    "spot_sell": 35.56
    },
    "GBP": {
     "cash_buy": 41.83,
     "cash_sell": 42.83,
-    "spot_buy": 42.25,
-    "spot_sell": 42.41
+    "spot_buy": 42.13,
+    "spot_sell": 42.53
    },
    "HKD": {
     "cash_buy": 4.128,
     "cash_sell": 4.288,
-    "spot_buy": 4.218,
-    "spot_sell": 4.238
+    "spot_buy": 4.198,
+    "spot_sell": 4.258
    },
    "JPY": {
     "cash_buy": 0.2019,
     "cash_sell": 0.2089,
-    "spot_buy": 0.2041,
-    "spot_sell": 0.2057
+    "spot_buy": 0.2029,
+    "spot_sell": 0.2069
    },
    "MXN": {
-    "spot_buy": 1.638,
-    "spot_sell": 1.658
+    "spot_buy": 1.608,
+    "spot_sell": 1.688
    },
    "NZD": {
-    "spot_buy": 17.69,
-    "spot_sell": 17.81
+    "spot_buy": 17.63,
+    "spot_sell": 17.87
    },
    "SEK": {
-    "spot_buy": 3.129,
-    "spot_sell": 3.159
+    "spot_buy": 3.114,
+    "spot_sell": 3.174
    },
    "SGD": {
-    "spot_buy": 25.415,
-    "spot_sell": 25.485
+    "spot_buy": 25.38,
+    "spot_sell": 25.54
    },
    "THB": {
-    "spot_buy": 0.962,
-    "spot_sell": 0.982
+    "spot_buy": 0.949,
+    "spot_sell": 0.989
    },
    "USD": {
     "cash_buy": 32.84,
     "cash_sell": 33.39,
-    "spot_buy": 33.121,
-    "spot_sell": 33.159
+    "spot_buy": 33.09,
+    "spot_sell": 33.19
    },
    "ZAR": {
-    "spot_buy": 1.84,
-    "spot_sell": 1.89
+    "spot_buy": 1.812,
+    "spot_sell": 1.912
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "FIRST": {
   "bank_code": "FIRST",
@@ -315,7 +315,7 @@
     "spot_sell": 1.918
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "FUBON": {
   "bank_code": "FUBON",
@@ -392,7 +392,7 @@
     "spot_sell": 1.9264
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "HNCB": {
   "bank_code": "HNCB",
@@ -455,7 +455,7 @@
     "spot_sell": 1.915
    }
   },
-  "updated_at": "2026-12-20T14:12:16+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "LANDBANK": {
   "bank_code": "LANDBANK",
@@ -532,7 +532,7 @@
     "spot_sell": 1.92
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "MEGA": {
   "bank_code": "MEGA",
@@ -557,8 +557,8 @@
     "spot_sell": 38.22
    },
    "CNY": {
-    "cash_buy": 4.838,
-    "cash_sell": 5.0,
+    "cash_buy": 4.839,
+    "cash_sell": 5.001,
     "spot_buy": 4.909,
     "spot_sell": 4.959
    },
@@ -569,10 +569,10 @@
     "spot_sell": 35.53
    },
    "GBP": {
-    "cash_buy": 41.08,
-    "cash_sell": 43.22,
-    "spot_buy": 42.11,
-    "spot_sell": 42.51
+    "cash_buy": 41.05,
+    "cash_sell": 43.19,
+    "spot_buy": 42.08,
+    "spot_sell": 42.48
    },
    "HKD": {
     "cash_buy": 4.068,
@@ -603,10 +603,10 @@
     "cash_sell": 8.493
    },
    "NZD": {
-    "cash_buy": 17.23,
-    "cash_sell": 18.1,
-    "spot_buy": 17.62,
-    "spot_sell": 17.82
+    "cash_buy": 17.27,
+    "cash_sell": 18.14,
+    "spot_buy": 17.66,
+    "spot_sell": 17.86
    },
    "PHP": {
     "cash_buy": 0.46,
@@ -643,7 +643,7 @@
     "spot_sell": 1.92
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "SINOPAC": {
   "bank_code": "SINOPAC",
@@ -724,7 +724,7 @@
     "spot_sell": 1.9047
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "TAISHIN": {
   "bank_code": "TAISHIN",
@@ -737,30 +737,30 @@
     "spot_sell": 21.509
    },
    "CAD": {
-    "cash_buy": 22.549,
-    "cash_sell": 23.369,
-    "spot_buy": 22.839,
-    "spot_sell": 23.079
+    "cash_buy": 22.552,
+    "cash_sell": 23.372,
+    "spot_buy": 22.842,
+    "spot_sell": 23.082
    },
    "CHF": {
-    "spot_buy": 37.893,
-    "spot_sell": 38.273
+    "spot_buy": 37.911,
+    "spot_sell": 38.291
    },
    "CNY": {
-    "cash_buy": 4.8421,
-    "cash_sell": 4.9721,
-    "spot_buy": 4.9111,
-    "spot_sell": 4.9571
+    "cash_buy": 4.8423,
+    "cash_sell": 4.9723,
+    "spot_buy": 4.9113,
+    "spot_sell": 4.9573
    },
    "EUR": {
-    "cash_buy": 34.812,
-    "cash_sell": 35.828,
-    "spot_buy": 35.145,
-    "spot_sell": 35.495
+    "cash_buy": 34.819,
+    "cash_sell": 35.835,
+    "spot_buy": 35.152,
+    "spot_sell": 35.502
    },
    "GBP": {
-    "spot_buy": 42.082,
-    "spot_sell": 42.522
+    "spot_buy": 42.059,
+    "spot_sell": 42.499
    },
    "HKD": {
     "cash_buy": 4.1569,
@@ -775,14 +775,14 @@
     "spot_sell": 0.2062
    },
    "NZD": {
-    "cash_buy": 17.385,
-    "cash_sell": 18.03,
-    "spot_buy": 17.59,
-    "spot_sell": 17.83
+    "cash_buy": 17.428,
+    "cash_sell": 18.073,
+    "spot_buy": 17.633,
+    "spot_sell": 17.873
    },
    "SEK": {
-    "spot_buy": 3.1112,
-    "spot_sell": 3.1712
+    "spot_buy": 3.1113,
+    "spot_sell": 3.1713
    },
    "SGD": {
     "cash_buy": 24.993,
@@ -801,11 +801,11 @@
     "spot_sell": 33.201
    },
    "ZAR": {
-    "spot_buy": 1.8285,
-    "spot_sell": 1.9085
+    "spot_buy": 1.8281,
+    "spot_sell": 1.9081
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  },
  "TCB": {
   "bank_code": "TCB",
@@ -880,6 +880,6 @@
     "spot_sell": 1.9221
    }
   },
-  "updated_at": "2026-12-20T21:13:28+08:00"
+  "updated_at": "2026-12-21T02:16:52+08:00"
  }
 }
