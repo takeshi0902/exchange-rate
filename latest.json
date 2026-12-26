@@ -151,7 +151,7 @@
     "spot_sell": 1.913
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "ESUN": {
   "bank_code": "ESUN",
@@ -234,7 +234,7 @@
     "spot_sell": 1.914
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "FIRST": {
   "bank_code": "FIRST",
@@ -315,7 +315,7 @@
     "spot_sell": 1.912
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "FUBON": {
   "bank_code": "FUBON",
@@ -392,7 +392,7 @@
     "spot_sell": 1.9232
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "HNCB": {
   "bank_code": "HNCB",
@@ -532,7 +532,7 @@
     "spot_sell": 1.914
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "MEGA": {
   "bank_code": "MEGA",
@@ -643,7 +643,7 @@
     "spot_sell": 1.92
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "SINOPAC": {
   "bank_code": "SINOPAC",
@@ -724,7 +724,7 @@
     "spot_sell": 1.898
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "TAISHIN": {
   "bank_code": "TAISHIN",
@@ -743,8 +743,8 @@
     "spot_sell": 23.162
    },
    "CHF": {
-    "spot_buy": 38.099,
-    "spot_sell": 38.479
+    "spot_buy": 38.095,
+    "spot_sell": 38.475
    },
    "CNY": {
     "cash_buy": 4.853,
@@ -781,8 +781,8 @@
     "spot_sell": 17.962
    },
    "SEK": {
-    "spot_buy": 3.1175,
-    "spot_sell": 3.1775
+    "spot_buy": 3.1173,
+    "spot_sell": 3.1773
    },
    "SGD": {
     "cash_buy": 25.018,
@@ -805,7 +805,7 @@
     "spot_sell": 1.9034
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  },
  "TCB": {
   "bank_code": "TCB",
@@ -880,6 +880,6 @@
     "spot_sell": 1.9298
    }
   },
-  "updated_at": "2026-12-26T07:54:11+08:00"
+  "updated_at": "2026-12-26T13:42:53+08:00"
  }
 }
