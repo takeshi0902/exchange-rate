@@ -151,7 +151,7 @@
     "spot_sell": 1.885
    }
   },
-  "updated_at": "2027-01-01T08:23:19+08:00"
+  "updated_at": "2027-01-01T16:08:06+08:00"
  },
  "ESUN": {
   "bank_code": "ESUN",
@@ -234,7 +234,7 @@
     "spot_sell": 1.883
    }
   },
-  "updated_at": "2027-01-01T08:23:19+08:00"
+  "updated_at": "2027-01-01T16:08:06+08:00"
  },
  "FIRST": {
   "bank_code": "FIRST",
@@ -315,7 +315,7 @@
     "spot_sell": 1.888
    }
   },
-  "updated_at": "2027-01-01T08:23:19+08:00"
+  "updated_at": "2027-01-01T16:08:06+08:00"
  },
  "FUBON": {
   "bank_code": "FUBON",
@@ -392,7 +392,7 @@
     "spot_sell": 1.8931
    }
   },
-  "updated_at": "2027-01-01T08:23:19+08:00"
+  "updated_at": "2027-01-01T16:08:06+08:00"
  },
  "HNCB": {
   "bank_code": "HNCB",
@@ -557,10 +557,10 @@
     "spot_sell": 37.94
    },
    "CNY": {
-    "cash_buy": 4.867,
-    "cash_sell": 5.029,
-    "spot_buy": 4.937,
-    "spot_sell": 4.987
+    "cash_buy": 4.868,
+    "cash_sell": 5.03,
+    "spot_buy": 4.938,
+    "spot_sell": 4.988
    },
    "EUR": {
     "cash_buy": 34.08,
@@ -595,8 +595,8 @@
     "cash_sell": 0.0269
    },
    "MOP": {
-    "cash_buy": 3.807,
-    "cash_sell": 4.381
+    "cash_buy": 3.81,
+    "cash_sell": 4.384
    },
    "MYR": {
     "cash_buy": 6.731,
@@ -643,7 +643,7 @@
     "spot_sell": 1.89
    }
   },
-  "updated_at": "2027-01-01T08:23:19+08:00"
+  "updated_at": "2027-01-01T16:08:06+08:00"
  },
  "SINOPAC": {
   "bank_code": "SINOPAC",
@@ -880,6 +880,6 @@
     "spot_sell": 1.9032
    }
   },
-  "updated_at": "2027-01-01T08:23:19+08:00"
+  "updated_at": "2027-01-01T16:08:06+08:00"
  }
 }
