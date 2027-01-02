@@ -1,57 +1,57 @@
 {
  "CATHAY": {
-  "consecutive_fails": 42,
+  "consecutive_fails": 43,
   "last_ok": "2026-12-21T16:46:55+08:00",
   "notified": true
  },
  "CHB": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  },
  "ESUN": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  },
  "FIRST": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  },
  "FUBON": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  },
  "HNCB": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  },
  "LANDBANK": {
-  "consecutive_fails": 5,
+  "consecutive_fails": 6,
   "last_ok": "2026-12-31T18:39:45+08:00",
   "notified": true
  },
  "MEGA": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  },
  "SINOPAC": {
-  "consecutive_fails": 6,
+  "consecutive_fails": 7,
   "last_ok": "2026-12-31T10:34:03+08:00",
   "notified": true
  },
  "TAISHIN": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  },
  "TCB": {
   "consecutive_fails": 0,
-  "last_ok": "2027-01-02T07:30:07+08:00",
+  "last_ok": "2027-01-02T13:56:44+08:00",
   "notified": false
  }
 }

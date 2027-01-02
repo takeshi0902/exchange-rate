@@ -151,7 +151,7 @@
     "spot_sell": 1.885
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  },
  "ESUN": {
   "bank_code": "ESUN",
@@ -234,7 +234,7 @@
     "spot_sell": 1.883
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  },
  "FIRST": {
   "bank_code": "FIRST",
@@ -315,7 +315,7 @@
     "spot_sell": 1.888
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  },
  "FUBON": {
   "bank_code": "FUBON",
@@ -392,7 +392,7 @@
     "spot_sell": 1.8931
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  },
  "HNCB": {
   "bank_code": "HNCB",
@@ -455,7 +455,7 @@
     "spot_sell": 1.89
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  },
  "LANDBANK": {
   "bank_code": "LANDBANK",
@@ -643,7 +643,7 @@
     "spot_sell": 1.89
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  },
  "SINOPAC": {
   "bank_code": "SINOPAC",
@@ -743,8 +743,8 @@
     "spot_sell": 23.003
    },
    "CHF": {
-    "spot_buy": 37.633,
-    "spot_sell": 38.013
+    "spot_buy": 37.638,
+    "spot_sell": 38.018
    },
    "CNY": {
     "cash_buy": 4.8717,
@@ -775,14 +775,14 @@
     "spot_sell": 0.2046
    },
    "NZD": {
-    "cash_buy": 17.273,
-    "cash_sell": 17.918,
-    "spot_buy": 17.478,
-    "spot_sell": 17.718
+    "cash_buy": 17.276,
+    "cash_sell": 17.921,
+    "spot_buy": 17.481,
+    "spot_sell": 17.721
    },
    "SEK": {
-    "spot_buy": 3.0744,
-    "spot_sell": 3.1344
+    "spot_buy": 3.0746,
+    "spot_sell": 3.1346
    },
    "SGD": {
     "cash_buy": 24.952,
@@ -801,11 +801,11 @@
     "spot_sell": 33.183
    },
    "ZAR": {
-    "spot_buy": 1.7947,
-    "spot_sell": 1.8747
+    "spot_buy": 1.7948,
+    "spot_sell": 1.8748
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  },
  "TCB": {
   "bank_code": "TCB",
@@ -880,6 +880,6 @@
     "spot_sell": 1.9032
    }
   },
-  "updated_at": "2027-01-02T07:30:07+08:00"
+  "updated_at": "2027-01-02T13:56:44+08:00"
  }
 }
